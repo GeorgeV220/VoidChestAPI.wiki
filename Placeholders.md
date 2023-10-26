@@ -1,3 +1,4 @@
+## PlaceholderAPI placeholders:
 | Placeholder                   | Description                                       |
 | ----------------------------- | -----------------------------------------------   |
 | `voidchest_voidchests`       | The amount of player voidchests.                 |
